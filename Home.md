@@ -1,1 +1,3 @@
-Welcome to the sample-android-java wiki!
+# Customize
+
+- [[Deploy to DeployGate]]
