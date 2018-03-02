@@ -10,7 +10,21 @@ Please get "API key" from [profile page](https://deploygate.com/settings).
 
 Please refer to https://github.com/DeployGate/gradle-deploygate-plugin#gradle-way
 
-You need to config `build.gradle` and `app/build.gradle`.
+Sample:`build.gradle`
+```groovy
+buildscript {
+    dependencies {
+        // ...
+        classpath 'com.deploygate:gradle:1.1.4'
+    }
+}
+```
+
+Sample: `app/build.gradle`.
+```groovy
+apply plugin: 'com.android.application'
+apply plugin: 'deploygate'
+```
 
 ### 2. setup CircleCI config
 
